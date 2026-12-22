@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0032-longest-valid-parentheses) |
+| [0070-climbing-stairs](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0509-fibonacci-number) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0268-missing-number) |
@@ -751,5 +753,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

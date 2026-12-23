@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0268-missing-number) |
+| [0289-game-of-life](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0289-game-of-life) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0540-single-element-in-a-sorted-array) |
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0289-game-of-life](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0289-game-of-life) |
 | [0412-fizz-buzz](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0735-asteroid-collision) |
 | [1920-build-array-from-permutation](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1920-build-array-from-permutation) |
@@ -532,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0073-set-matrix-zeroes) |
 | [0130-surrounded-regions](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0200-number-of-islands) |
+| [0289-game-of-life](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0289-game-of-life) |
 | [0733-flood-fill](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0827-making-a-large-island) |

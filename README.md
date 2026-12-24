@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0048-rotate-image) |
+| [0055-jump-game](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0078-subsets) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0152-maximum-product-subarray) |
@@ -616,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0135-candy) |
 | [0402-remove-k-digits](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0402-remove-k-digits) |
 | [0605-can-place-flowers](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0605-can-place-flowers) |

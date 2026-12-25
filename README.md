@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0268-missing-number) |
 | [0289-game-of-life](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0289-game-of-life) |
+| [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0540-single-element-in-a-sorted-array) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0721-accounts-merge) |
@@ -770,4 +773,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0509-fibonacci-number) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->

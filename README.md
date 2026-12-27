@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0268-missing-number) |
 | [0289-game-of-life](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0289-game-of-life) |
+| [0300-longest-increasing-subsequence](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0496-next-greater-element-i) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0518-coin-change-ii) |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0268-missing-number) |
+| [0300-longest-increasing-subsequence](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0300-longest-increasing-subsequence) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0704-binary-search) |
 | [0778-swim-in-rising-water](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0778-swim-in-rising-water) |
@@ -793,4 +796,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->

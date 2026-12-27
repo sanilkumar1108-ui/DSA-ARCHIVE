@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3110-score-of-a-string](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3524-find-x-value-of-array-i](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3783-mirror-distance-of-an-integer](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3498-reverse-degree-of-a-string](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/3925-concatenate-array-with-reverse) |
 ## Tree
 |  |

@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0058-length-of-last-word) |
+| [0072-edit-distance](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0151-reverse-words-in-a-string) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0198-house-robber) |

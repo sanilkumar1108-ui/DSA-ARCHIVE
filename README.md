@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1020-number-of-enclaves) |
+| [1049-last-stone-weight-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1049-last-stone-weight-ii) |
 | [1051-height-checker](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1051-height-checker) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1025-divisor-game) |
+| [1049-last-stone-weight-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -807,6 +809,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -829,4 +832,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/sanilkumar1108-ui/DSA-ARCHIVE/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
